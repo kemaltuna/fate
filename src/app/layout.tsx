@@ -3,8 +3,8 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Fate's Decree | DnD Raffle",
-  description: "A mystical tool to decide the fate of champions. Or is it preordained?",
+  title: "Fate's Decree - Random Name Picker",
+  description: "A beautiful wheel spinner for random selection and raffles. Perfect for giveaways, team selection, and decision making.",
 };
 
 export default function RootLayout({
