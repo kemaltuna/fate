@@ -47,14 +47,14 @@ export default function WheelOfFortune({ participants, winner, isRolling, onFini
         }
     }, [isRolling, winner, participants, needleControls, onFinish]);
 
-    if (participants.length === 0) return null;
-
-    const segmentAngle = 360 / participants.length;
+    // Show wheel even with no participants (use placeholder)
+    const displayParticipants = participants.length > 0 ? participants : ['Enter', 'Names', 'To', 'Begin'];
+    const segmentAngle = 360 / displayParticipants.length;
 
     // "Groove" Effect: Each segment has dark edges and a transparent center.
     // This creates natural shadow separators between distinct items, works for Odd/Even counts.
     // Logic: Black(Start) -> Transparent(Middle) -> Black(End)
-    const gradientStops = participants.map((_, i) => {
+    const gradientStops = displayParticipants.map((_, i) => {
         const start = i * segmentAngle;
         const end = (i + 1) * segmentAngle;
         return `rgba(0,0,0,0.7) ${start}deg, transparent ${start + 15}deg, transparent ${end - 15}deg, rgba(0,0,0,0.7) ${end}deg`;
@@ -88,7 +88,7 @@ export default function WheelOfFortune({ participants, winner, isRolling, onFini
                 }}></div>
 
                 {/* Render Static Segments Text */}
-                {participants.map((p, i) => {
+                {displayParticipants.map((p, i) => {
                     // Calculate position for text
                     // Angle for the middle of the segment
                     const angle = (i * segmentAngle) + (segmentAngle / 2);
