@@ -1,0 +1,889 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "master@dnd.com",
+      "name": "Dungeon Master",
+      "role": "MASTER",
+      "password": "admin"
+    }
+  ],
+  "history": [
+    {
+      "id": "w1x2og",
+      "date": "2025-12-11T17:08:28.217Z",
+      "winner": "S",
+      "participants": [
+        "ds4",
+        "sdgs",
+        "sfhdasf",
+        "adg",
+        "adfgha",
+        "fgSG",
+        "S"
+      ]
+    },
+    {
+      "id": "xtbbdf",
+      "date": "2025-12-11T17:08:14.328Z",
+      "winner": "sdgs",
+      "participants": [
+        "ds4",
+        "sdgs",
+        "sfhdasf",
+        "adg",
+        "adfgha",
+        "fgSG",
+        "S"
+      ]
+    },
+    {
+      "id": "u5ti4i",
+      "date": "2025-12-11T17:00:30.957Z",
+      "winner": "qgrSVDCEWFACD",
+      "participants": [
+        "akkvn",
+        "metnbgf",
+        "menhbgw",
+        "mjye gw",
+        "wrbeqqS",
+        "QGERVSDC",
+        "qgrSVDCEWFACD",
+        "WEFDAC<"
+      ]
+    },
+    {
+      "id": "v375cb",
+      "date": "2025-12-11T16:59:31.347Z",
+      "winner": "akkvn",
+      "participants": [
+        "akkvn",
+        "metnbgf",
+        "menhbgw",
+        "mjye gw",
+        "wrbeqqS",
+        "QGERVSDC",
+        "qgrSVDCEWFACD",
+        "WEFDAC<"
+      ]
+    },
+    {
+      "id": "rr6zl7",
+      "date": "2025-12-11T16:57:32.916Z",
+      "winner": "GARSVD",
+      "participants": [
+        "DVSDV",
+        "MHSNFG",
+        "ÖRJMHNS",
+        "TABDFV",
+        "GARSVD",
+        "htab"
+      ]
+    },
+    {
+      "id": "d4zxt8",
+      "date": "2025-12-11T16:57:09.671Z",
+      "winner": "WRHTABF",
+      "participants": [
+        "ÇAÖMFN",
+        "AJTRG",
+        "YMTHNG",
+        "WRHTABF",
+        "NHSFG",
+        "GABDFV"
+      ]
+    },
+    {
+      "id": "th31th",
+      "date": "2025-12-11T16:51:47.523Z",
+      "winner": "JTKMSTHM",
+      "participants": [
+        "aKFDJLGFJ",
+        "sGADFHD",
+        "ADGNSAGNSA",
+        "SGNGFSNS",
+        "GDNAADGB",
+        "ADFBADBADB",
+        "DAFTHJRY",
+        "JTKMSTHM",
+        "SDVB <SD",
+        "SgfW"
+      ]
+    },
+    {
+      "id": "m8s14",
+      "date": "2025-12-11T16:51:27.160Z",
+      "winner": "SGNGFSNS",
+      "participants": [
+        "aKFDJLGFJ",
+        "sGADFHD",
+        "ADGNSAGNSA",
+        "SGNGFSNS",
+        "GDNAADGB",
+        "ADFBADBADB",
+        "DAFTHJRY",
+        "JTKMSTHM",
+        "SDVB <SD",
+        "SgfW"
+      ]
+    },
+    {
+      "id": "zcoqk",
+      "date": "2025-12-11T16:50:30.321Z",
+      "winner": "sççdmg",
+      "participants": [
+        "sççdmg",
+        "sdgs",
+        "ns",
+        "sfhm",
+        "fh",
+        "ngb",
+        "dfb"
+      ]
+    },
+    {
+      "id": "z4dz9",
+      "date": "2025-12-11T16:48:50.671Z",
+      "winner": "asfknasf",
+      "participants": [
+        "aısfnang",
+        "abtyj",
+        "hsm",
+        "ganhyj",
+        "a bgnywj",
+        "gfnsht",
+        "asfknasf",
+        "alsfnalsfn"
+      ]
+    },
+    {
+      "id": "1xlpu",
+      "date": "2025-12-11T16:41:01.042Z",
+      "winner": "86ö9mn",
+      "participants": [
+        "sgdg",
+        "grny",
+        "öuö",
+        "cv",
+        "etgherg",
+        "csdewv",
+        "ynjtyn",
+        "31y1g",
+        "5689m",
+        "86ö9mn",
+        "64v5qc",
+        "98yt3e",
+        "erfd",
+        "ytjnfg",
+        "öumjy"
+      ]
+    },
+    {
+      "id": "y7qbrs",
+      "date": "2025-12-11T16:40:21.494Z",
+      "winner": "A",
+      "participants": [
+        "ASŞFNALKVDN",
+        "aa klad kad",
+        "kdm aadlkşf",
+        "s VCKNM ğ D",
+        "A",
+        "D",
+        "d",
+        "d sv",
+        "f sdvd",
+        "sd s",
+        "d sd",
+        "d",
+        "sbfs",
+        "bfbd"
+      ]
+    },
+    {
+      "id": "m7nb3u",
+      "date": "2025-12-11T16:39:28.545Z",
+      "winner": "ASLKN",
+      "participants": [
+        "KASDMF",
+        "ASMCN",
+        "ASLKN"
+      ]
+    },
+    {
+      "id": "eevo58",
+      "date": "2025-12-11T16:39:11.711Z",
+      "winner": "laknfşad",
+      "participants": [
+        "laknfşad",
+        "AŞŞKNAC"
+      ]
+    },
+    {
+      "id": "wde04",
+      "date": "2025-12-11T16:37:21.846Z",
+      "winner": "laknfşad",
+      "participants": [
+        "laknfşad",
+        "AŞŞKNAC"
+      ]
+    },
+    {
+      "id": "zu9y4g",
+      "date": "2025-12-11T16:37:07.154Z",
+      "winner": "asf",
+      "participants": [
+        "dsfa",
+        "asfa",
+        "asf",
+        "adf",
+        "dghdfmgd",
+        "udh",
+        "xv",
+        "b"
+      ]
+    },
+    {
+      "id": "ihxg89",
+      "date": "2025-12-11T16:32:46.250Z",
+      "winner": "b",
+      "participants": [
+        "dsfa",
+        "asfa",
+        "asf",
+        "adf",
+        "dghdfmgd",
+        "udh",
+        "xv",
+        "b"
+      ]
+    },
+    {
+      "id": "3k41vq",
+      "date": "2025-12-11T16:24:09.848Z",
+      "winner": "asldna",
+      "participants": [
+        "asldna",
+        "aşlsfkjşad",
+        "aslkdgnlkS",
+        "SLDNl",
+        "AKSFJFALK",
+        "SLDJGNşlSK",
+        "SLKKJDGNşlf",
+        "dsnb b",
+        "dka vj",
+        "akdjfv",
+        "ljvn x",
+        "lşskvn",
+        "m c"
+      ]
+    },
+    {
+      "id": "8djbyk",
+      "date": "2025-12-11T16:23:49.172Z",
+      "winner": "SLDNl",
+      "participants": [
+        "asldna",
+        "aşlsfkjşad",
+        "aslkdgnlkS",
+        "SLDNl"
+      ]
+    },
+    {
+      "id": "gijbr4p",
+      "date": "2025-12-11T16:23:26.648Z",
+      "winner": "asf",
+      "participants": [
+        "as",
+        "asd",
+        "asf",
+        "asf"
+      ]
+    },
+    {
+      "id": "0vn2o",
+      "date": "2025-12-11T16:15:45.555Z",
+      "winner": "asdn",
+      "participants": [
+        "asdn",
+        "asllkdn",
+        "aslkkfn",
+        "şaslkdnf",
+        "AŞLKFKN",
+        "SŞALDN",
+        "AŞLKSFN",
+        "aLŞKFDN"
+      ]
+    },
+    {
+      "id": "7p5gi9",
+      "date": "2025-12-11T16:15:19.888Z",
+      "winner": "a  c,, ,s,7",
+      "participants": [
+        "a  c,, ,s,7",
+        "ca",
+        "casf"
+      ]
+    },
+    {
+      "id": "xmg5n",
+      "date": "2025-12-11T16:10:54.698Z",
+      "winner": "S",
+      "participants": [
+        "AS",
+        "S"
+      ]
+    },
+    {
+      "id": "msszrk",
+      "date": "2025-12-11T16:08:20.051Z",
+      "winner": "AS",
+      "participants": [
+        "AS",
+        "S"
+      ]
+    },
+    {
+      "id": "edr38",
+      "date": "2025-12-11T16:06:26.587Z",
+      "winner": "asfaf",
+      "participants": [
+        "aflmadfşl",
+        "asfaf",
+        "aff",
+        "sGS"
+      ]
+    },
+    {
+      "id": "7q3hui",
+      "date": "2025-12-11T16:06:00.355Z",
+      "winner": "gh",
+      "participants": [
+        "asdf",
+        "faf",
+        "dfah",
+        "gh"
+      ]
+    },
+    {
+      "id": "7c8bt",
+      "date": "2025-12-11T16:04:55.437Z",
+      "winner": "s",
+      "participants": [
+        "s",
+        "a"
+      ]
+    },
+    {
+      "id": "rz8xzp",
+      "date": "2025-12-11T16:03:22.796Z",
+      "winner": "a",
+      "participants": [
+        "aa",
+        "a"
+      ]
+    },
+    {
+      "id": "yktjwg",
+      "date": "2025-12-11T16:02:11.630Z",
+      "winner": "aa",
+      "participants": [
+        "aa",
+        "a"
+      ]
+    },
+    {
+      "id": "ypts9g",
+      "date": "2025-12-11T15:53:15.390Z",
+      "winner": "s",
+      "participants": [
+        "a",
+        "s"
+      ]
+    },
+    {
+      "id": "b81dx",
+      "date": "2025-12-11T15:42:06.510Z",
+      "winner": "s",
+      "participants": [
+        "a",
+        "s"
+      ]
+    },
+    {
+      "id": "nclavj",
+      "date": "2025-12-11T15:33:46.533Z",
+      "winner": "sa",
+      "participants": [
+        "sa",
+        "as"
+      ]
+    },
+    {
+      "id": "6z0ce",
+      "date": "2025-12-11T15:32:43.964Z",
+      "winner": "as",
+      "participants": [
+        "sa",
+        "as"
+      ]
+    },
+    {
+      "id": "jr0atm",
+      "date": "2025-12-11T15:30:54.134Z",
+      "winner": "aslş",
+      "participants": [
+        "aslş",
+        "asd"
+      ]
+    },
+    {
+      "id": "8fd9",
+      "date": "2025-12-11T15:30:45.427Z",
+      "winner": "asd",
+      "participants": [
+        "aslş",
+        "asd"
+      ]
+    },
+    {
+      "id": "e1qdwo",
+      "date": "2025-12-11T15:30:36.882Z",
+      "winner": "aslş",
+      "participants": [
+        "aslş",
+        "asd"
+      ]
+    },
+    {
+      "id": "dmg6e",
+      "date": "2025-12-11T15:16:32.571Z",
+      "winner": "aljns",
+      "participants": [
+        "aljns",
+        "ksnm"
+      ]
+    },
+    {
+      "id": "0swnci",
+      "date": "2025-12-11T15:14:28.609Z",
+      "winner": "sax,",
+      "participants": [
+        "sax,",
+        "xx"
+      ]
+    },
+    {
+      "id": "n1b5ff",
+      "date": "2025-12-11T15:06:17.180Z",
+      "winner": "m",
+      "participants": [
+        "m",
+        "m"
+      ]
+    },
+    {
+      "id": "34ldw",
+      "date": "2025-12-11T14:48:46.622Z",
+      "winner": "nezzat",
+      "participants": [
+        "mehmet",
+        "kal",
+        "ali",
+        "nezzat"
+      ]
+    },
+    {
+      "id": "rdl35g",
+      "date": "2025-12-11T14:48:31.281Z",
+      "winner": "kal",
+      "participants": [
+        "mehmet",
+        "kal",
+        "ali",
+        "nezzat"
+      ]
+    },
+    {
+      "id": "z85gd5",
+      "date": "2025-12-11T14:47:41.224Z",
+      "winner": "kal",
+      "participants": [
+        "mehmet",
+        "kal",
+        "ali",
+        "nezzat",
+        "bal",
+        "kelren"
+      ]
+    },
+    {
+      "id": "jfjg3u",
+      "date": "2025-12-11T14:47:00.387Z",
+      "winner": "ali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "xen1o",
+      "date": "2025-12-11T14:45:24.840Z",
+      "winner": "kali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "n648c",
+      "date": "2025-12-11T14:45:03.601Z",
+      "winner": "kali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "pljt4",
+      "date": "2025-12-11T14:44:41.245Z",
+      "winner": "kali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "sv1nlj",
+      "date": "2025-12-11T14:43:55.314Z",
+      "winner": "nazik",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "dxgdg6",
+      "date": "2025-12-11T14:43:41.807Z",
+      "winner": "ali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "2imc3l",
+      "date": "2025-12-11T14:43:31.936Z",
+      "winner": "ali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "93xkyj",
+      "date": "2025-12-11T14:43:13.321Z",
+      "winner": "kali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "spbxc",
+      "date": "2025-12-11T14:36:10.107Z",
+      "winner": "ali",
+      "participants": [
+        "ali",
+        "nazik",
+        "kali"
+      ]
+    },
+    {
+      "id": "1qaiaj",
+      "date": "2025-12-11T14:31:29.582Z",
+      "winner": "mmehmet",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila"
+      ]
+    },
+    {
+      "id": "efz35c",
+      "date": "2025-12-11T14:31:21.407Z",
+      "winner": "kuzen",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila"
+      ]
+    },
+    {
+      "id": "j3kgns",
+      "date": "2025-12-11T14:31:17.369Z",
+      "winner": "ila",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila"
+      ]
+    },
+    {
+      "id": "fv69od",
+      "date": "2025-12-11T14:26:28.670Z",
+      "winner": "kuzen",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila"
+      ]
+    },
+    {
+      "id": "eqi7k",
+      "date": "2025-12-11T14:19:32.057Z",
+      "winner": "lks",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila",
+        "lks"
+      ]
+    },
+    {
+      "id": "wip5h",
+      "date": "2025-12-11T14:17:56.859Z",
+      "winner": "mmehmet",
+      "participants": [
+        "mmehmet",
+        "kuzen",
+        "ila",
+        "lks"
+      ]
+    },
+    {
+      "id": "3wmrg8",
+      "date": "2025-12-11T14:17:31.342Z",
+      "winner": "lmş",
+      "participants": [
+        "nalbu",
+        "nşş",
+        "lmş",
+        "lln"
+      ]
+    },
+    {
+      "id": "r1i3as",
+      "date": "2025-12-11T14:17:23.026Z",
+      "winner": "lmş",
+      "participants": [
+        "nalbu",
+        "nşş",
+        "lmş",
+        "lln"
+      ]
+    },
+    {
+      "id": "14vzti",
+      "date": "2025-12-11T14:17:12.054Z",
+      "winner": "nşş",
+      "participants": [
+        "nalbu",
+        "nşş",
+        "lmş",
+        "lln"
+      ]
+    },
+    {
+      "id": "v4kod9",
+      "date": "2025-12-11T14:16:17.053Z",
+      "winner": "nşş",
+      "participants": [
+        "nalbu",
+        "nşş",
+        "lmş",
+        "lln"
+      ]
+    },
+    {
+      "id": "bkcm1",
+      "date": "2025-12-11T14:14:00.551Z",
+      "winner": "ali",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "kuzen",
+        "cevat",
+        "ali"
+      ]
+    },
+    {
+      "id": "3nfh1",
+      "date": "2025-12-11T14:03:08.117Z",
+      "winner": "ahmet",
+      "participants": [
+        "mehemt",
+        "ahmet",
+        "kutsal"
+      ]
+    },
+    {
+      "id": "n8df3a",
+      "date": "2025-12-11T14:02:52.505Z",
+      "winner": "ahmet",
+      "participants": [
+        "mehemt",
+        "ahmet",
+        "kutsal"
+      ]
+    },
+    {
+      "id": "bnajk6",
+      "date": "2025-12-11T13:58:28.783Z",
+      "winner": "mehemt",
+      "participants": [
+        "mehemt",
+        "ahmet",
+        "kutsal"
+      ]
+    },
+    {
+      "id": "a9u39s",
+      "date": "2025-12-11T13:58:05.069Z",
+      "winner": "mehmet",
+      "participants": [
+        "mehmet",
+        "ufuk",
+        "ahmet"
+      ]
+    },
+    {
+      "id": "3ubpbu",
+      "date": "2025-12-11T13:57:50.435Z",
+      "winner": "mehmet",
+      "participants": [
+        "mehmet",
+        "ufuk",
+        "ahmet"
+      ]
+    },
+    {
+      "id": "knu38d",
+      "date": "2025-12-11T13:55:31.235Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ufuk",
+        "ahmet"
+      ]
+    },
+    {
+      "id": "gux4jv",
+      "date": "2025-12-11T13:55:20.869Z",
+      "winner": "mehmet",
+      "participants": [
+        "mehmet",
+        "ufuk",
+        "ahmet"
+      ]
+    },
+    {
+      "id": "19rplo",
+      "date": "2025-12-11T13:55:03.656Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ufuk",
+        "ahmet"
+      ]
+    },
+    {
+      "id": "1v4yxa",
+      "date": "2025-12-11T13:38:24.586Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "q3lb2p",
+      "date": "2025-12-11T13:38:07.617Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "2xot3v",
+      "date": "2025-12-11T13:37:51.711Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "01cmbs",
+      "date": "2025-12-11T13:37:38.742Z",
+      "winner": "ahmet",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "jnf4kq",
+      "date": "2025-12-11T13:37:25.939Z",
+      "winner": "ufuk",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "0cw4or",
+      "date": "2025-12-11T13:37:21.982Z",
+      "winner": "ahmet",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "tvpjv3",
+      "date": "2025-12-11T13:37:18.058Z",
+      "winner": "mehmet",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "ufuk"
+      ]
+    },
+    {
+      "id": "krqh2e",
+      "date": "2025-12-11T13:35:53.007Z",
+      "winner": "mehmet",
+      "participants": [
+        "mehmet",
+        "ahmet",
+        "kemal"
+      ]
+    }
+  ],
+  "riggingQueue": null
+}
